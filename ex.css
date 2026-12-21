@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 h1{
     text-align: center;
 }
@@ -60,4 +61,68 @@ input[type="submit"] {
     padding: 10px 25px;
     border: none;
     cursor: pointer;
+=======
+h1{
+    text-align: center;
+}
+
+h2
+{
+color: black;
+background-color: white;
+width: auto;
+height: auto;
+padding: 10px;
+text-align: center;
+}
+
+.form {
+    width: 400px;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+     box-shadow:
+        -15px 15px 25px rgba(255, 0, 0, 0.5),
+         15px 15px 25px rgba(255, 0, 0, 0.5),
+         0 20px 35px rgba(255, 0, 0, 0.4);
+
+}
+
+.row {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, select {
+    padding: 8px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="password"],
+input[type="date"],
+select {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.buttons {
+    text-align: center;
+}
+
+input[type="submit"] {
+    background-color: darkblue;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    cursor: pointer;
+>>>>>>> a8908e0 (Add registration page and CSS)
 }
