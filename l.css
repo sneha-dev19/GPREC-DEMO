@@ -1,0 +1,40 @@
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    text-align: center;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+.box {
+    background-color: white;
+    width: 300px;
+    padding: 30px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+h2 {
+    color: blue;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
