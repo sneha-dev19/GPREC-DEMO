@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Flexbox Layout</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: white;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .box {
+            background-color: darkgreen;
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            font-family: Arial, sans-serif;
+            font-size: 20px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 120px;
+        }
+
+        @media screen and (min-width: 768px) {
+            .box1 {
+                flex:2;
+            }
+
+            .box2,
+            .box3,
+            .box4,
+            .box5 {
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2 align="center">Flexbox Layout</h2>
+
+
+    <br>
+
+    <div class="container">
+
+        <div class="box box1">Box 1</div>
+
+        <div class="box box2">Box 2</div>
+
+        <div class="box box3">Box 3</div>
+
+        <div class="box box4">Box 4</div>
+
+        <div class="box box5">Box 5</div>
+
+    </div>
+
+</body>
+</html>
